@@ -1,0 +1,1 @@
+delta-spark==3.3.2   # pulls pyspark 3.5.x; same Spark line as Dataproc Serverless 2.2
